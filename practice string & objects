@@ -1,0 +1,33 @@
+const University = {
+    name : "AIUB",
+    location : "Banani",
+    established : 2003,
+    event : ["sports", "cultural", "academic"],
+    students : 5000,
+    faculty : 200,
+    uniqueFeature : {
+        library : "A large collection of books and resources",
+        researchCenters : "State-of-the-art research facilities",
+        results : "Consistently high academic performance",
+        research : "Cutting-edge research in various fields",
+        extracurricularActivities : {
+            sports : "Various sports facilities and teams",
+            cultural : "Cultural clubs and events",
+            academic : "Academic competitions and workshops"
+
+        }
+    }
+}
+University.uniqueFeature.extracurricularActivities.sports = "updated sports facilities and teams";
+//console.log(University.uniqueFeature.extracurricularActivities.sports);
+University.event.push("seminars");
+//console.log(University.event);
+University.students = 5500;
+//console.log(University.students);
+University.event[1] = "7th march celebration";
+//onsole.log(University.event);
+delete University.faculty;
+University.ranking = "5";
+//console.log(University);
+delete University.ranking;
+console.log(University);
